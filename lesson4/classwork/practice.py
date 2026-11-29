@@ -1,18 +1,27 @@
 import random
 
+# Skip problem 3 & problem 5
+
 # Problem 1
 # Create a list of 4 car brands.
 # Print the first and last.
 # Then add another brand using append() and print the updated list.
 
-
+cars = ["Toyota", "BMW", "Subaru", "Tesla"]
+print(cars[0])
+print(cars[len(cars) - 1])
+cars.append("Ford")
+print("After append:", cars)
 
 # Problem 2
 # Create a list of 5 numbers.
 # Print the number at index 2.
 # Then insert a new number at index 2 and print the updated list.
 
-
+nums = [13, 26, 39, 52, 65]
+print(nums[2])
+nums.insert(2, 99)
+print("After insert:", nums)
 
 # Problem 3
 # Create a list of 3 cities.
@@ -26,7 +35,11 @@ import random
 # Print a random one.
 # Then pop one at index 3 and print the updated list.
 
-
+extensions = ["pdf", "docx", "pptx", "xlsx", "jpg", "mp4"]
+rand_index = random.randint(0, len(extensions) - 1)
+print(extensions[rand_index])
+extensions.remove("pptx")
+print(extensions)
 
 # Problem 5
 # Create a list of 8 names.
